@@ -1,0 +1,86 @@
+/* סטייל בסיסי נקי: צבעים, טיפוגרפיה ואלמנטים מרכזיים */
+:root {
+  --brand: #0d6efd;
+  --bg: #f5f6fa;
+  --text: #2c3e50;
+  --muted: #6c757d;
+  --danger: #d9534f;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, Arial, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+}
+
+.wrap {
+  max-width: 1000px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+}
+
+h1 {
+  margin: 0 0 .25rem;
+}
+
+.muted {
+  color: var(--muted);
+  margin: .25rem 0 1rem;
+}
+
+/* גריד גמיש לכרטיסים */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1rem;
+}
+
+/* כרטיס תוכן */
+.card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 1rem;
+  box-shadow: 0 10px 30px rgba(0,0,0,.06);
+}
+
+/* טפסים פשוטים */
+.form {
+  display: grid;
+  gap: .6rem;
+}
+
+.form label {
+  display: grid;
+  gap: .25rem;
+  font-size: .95rem;
+}
+
+.form input {
+  padding: .6rem .7rem;
+  border: 1px solid #e1e5ea;
+  border-radius: 8px;
+}
+
+/* כפתורים כלליים */
+button {
+  background: var(--brand);
+  color: #fff;
+  border: 0;
+  border-radius: 8px;
+  padding: .6rem 1rem;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+button:hover {
+  filter: brightness(.95);
+}
+
+button.danger {
+  background: var(--danger);
+}
+
+.msg {
+  margin-top: .5rem;
+}
